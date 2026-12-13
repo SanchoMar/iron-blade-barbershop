@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IRON BLADE — мужской барбершоп</title>
+  <meta name="description" content="IRON BLADE — барбершоп для мужчин: стрижки, оформление бороды, королевское бритьё. Запись онлайн.">
+  <meta name="theme-color" content="#17181b">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header" id="top">
+    <div class="container header__inner">
+      <a href="#top" class="logo" aria-label="IRON BLADE — на главную">
+        <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M2 18 14 3h8L10 18z" fill="currentColor"/></svg>
+        <span>IRON BLADE</span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Основное меню">
+        <a href="#services">Услуги</a>
+        <a href="#masters">Мастера</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#contacts">Контакты</a>
+        <button type="button" class="btn btn--primary nav__cta" data-open-booking>Записаться</button>
+      </nav>
+      <button type="button" class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__text">
+          <h1>Мужские стрижки и борода без компромиссов</h1>
+          <p class="hero__lead">Точная работа машинкой и опасной бритвой, горячие полотенца и честный разговор о том, что вам подойдёт. Приходите с идеей или с щетиной — уйдёте с формой.</p>
+          <div class="hero__actions">
+            <button type="button" class="btn btn--primary btn--lg" data-open-booking>Записаться онлайн</button>
+            <a href="#services" class="btn btn--ghost btn--lg">Посмотреть прайс</a>
+          </div>
+          <dl class="stats">
+            <div><dt>рейтинг по 1 200 отзывам</dt><dd>4.9</dd></div>
+            <div><dt>работаем в городе</dt><dd>6 лет</dd></div>
+            <div><dt>мастера со стажем 5–9 лет</dt><dd>3</dd></div>
+          </dl>
+        </div>
+        <div class="hero__art" aria-hidden="true">
+          <div class="slab">
+            <div class="slab__inner">
+              <span class="outline">IRON</span>
+              <span class="outline">BLADE</span>
+              <small>Барбершоп, основан в 2020</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section__head">
+          <h2 id="services-title">Услуги и цены</h2>
+          <p>Цена окончательная: без доплат за длину волос и густоту бороды.</p>
+        </div>
+        <div class="grid grid--4">
+          <article class="card service">
+            <h3>Стрижка</h3>
+            <p>Мытьё головы, стрижка машинкой и ножницами, укладка стайлингом.</p>
+            <div class="service__meta"><span>45 мин</span><strong>1 800 ₽</strong></div>
+            <button type="button" class="btn btn--ghost btn--block" data-open-booking data-service="haircut">Выбрать</button>
+          </article>
+          <article class="card service">
+            <h3>Оформление бороды</h3>
+            <p>Моделирование контура, подравнивание, уход маслом и бальзамом.</p>
+            <div class="service__meta"><span>30 мин</span><strong>1 200 ₽</strong></div>
+            <button type="button" class="btn btn--ghost btn--block" data-open-booking data-service="beard">Выбрать</button>
+          </article>
+          <article class="card service service--hit">
+            <span class="badge">Выбирают чаще всего</span>
+            <h3>Стрижка + борода</h3>
+            <p>Полный образ за один визит: стрижка, борода и укладка. Выгоднее на 300 ₽.</p>
+            <div class="service__meta"><span>75 мин</span><strong>2 700 ₽</strong></div>
+            <button type="button" class="btn btn--primary btn--block" data-open-booking data-service="combo">Выбрать</button>
+          </article>
+          <article class="card service">
+            <h3>Королевское бритьё</h3>
+            <p>Опасная бритва, горячие полотенца, пена по старой рецептуре, лосьон.</p>
+            <div class="service__meta"><span>40 мин</span><strong>1 900 ₽</strong></div>
+            <button type="button" class="btn btn--ghost btn--block" data-open-booking data-service="royal">Выбрать</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="masters" aria-labelledby="masters-title">
+      <div class="container">
+        <div class="section__head">
+          <h2 id="masters-title">Мастера</h2>
+          <p>Каждый специализируется на своём. Не знаете, к кому идти — выберите «любой мастер», мы подберём.</p>
+        </div>
+        <div class="grid grid--3">
+          <article class="card master">
+            <div class="avatar" aria-hidden="true">АВ</div>
+            <h3>Артём Волков</h3>
+            <p class="master__role">Классические стрижки и фейды</p>
+            <p class="master__exp">Стаж 9 лет</p>
+            <blockquote>«Хорошая стрижка не бросается в глаза. Бросается человек, который её носит».</blockquote>
+            <button type="button" class="btn btn--ghost btn--block" data-open-booking data-master="artem">Записаться к Артёму</button>
+          </article>
+          <article class="card master">
+            <div class="avatar" aria-hidden="true">МИ</div>
+            <h3>Марат Исаев</h3>
+            <p class="master__role">Борода и королевское бритьё</p>
+            <p class="master__exp">Стаж 7 лет</p>
+            <blockquote>«Борода — это архитектура лица. Сначала линии, потом объём».</blockquote>
+            <button type="button" class="btn btn--ghost btn--block" data-open-booking data-master="marat">Записаться к Марату</button>
+          </article>
+          <article class="card master">
+            <div class="avatar" aria-hidden="true">ДО</div>
+            <h3>Денис Орлов</h3>
+            <p class="master__role">Текстурные и современные стрижки</p>
+            <p class="master__exp">Стаж 5 лет</p>
+            <blockquote>«Покажите фото, которое нравится, — я скажу честно, что сработает на вашей голове».</blockquote>
+            <button type="button" class="btn btn--ghost btn--block" data-open-booking data-master="denis">Записаться к Денису</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="reviews" aria-labelledby="reviews-title">
+      <div class="container">
+        <div class="section__head">
+          <h2 id="reviews-title">Отзывы клиентов</h2>
+          <p>Средняя оценка 4.9 на основе 1 200 отзывов.</p>
+        </div>
+        <div class="grid grid--3">
+          <figure class="card review">
+            <div class="stars" role="img" aria-label="Оценка 5 из 5">★★★★★</div>
+            <blockquote>Хожу к Артёму уже третий год. Фейд держится три недели, и каждый раз выходишь как после первой стрижки. Запись всегда вовремя, без ожидания в очереди.</blockquote>
+            <figcaption><strong>Игорь К.</strong><span>Клиент с 2023 года</span></figcaption>
+          </figure>
+          <figure class="card review">
+            <div class="stars" role="img" aria-label="Оценка 5 из 5">★★★★★</div>
+            <blockquote>Впервые попробовал королевское бритьё у Марата. Горячее полотенце, никакого раздражения. Теперь это моё ежемесячное расслабление перед важными встречами.</blockquote>
+            <figcaption><strong>Сергей П.</strong><span>Королевское бритьё</span></figcaption>
+          </figure>
+          <figure class="card review">
+            <div class="stars" role="img" aria-label="Оценка 5 из 5">★★★★★</div>
+            <blockquote>Принёс Денису фото из интернета. Он объяснил, что на моих волосах не получится, и предложил вариант лучше. Результат превзошёл ожидания.</blockquote>
+            <figcaption><strong>Алексей М.</strong><span>Стрижка + борода</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contacts">
+    <div class="container footer__grid">
+      <div>
+        <a href="#top" class="logo" aria-label="IRON BLADE — наверх">
+          <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M2 18 14 3h8L10 18z" fill="currentColor"/></svg>
+          <span>IRON BLADE</span>
+        </a>
+        <p class="footer__about">Мужской барбершоп. Стрижки, борода, бритьё и разговор по делу.</p>
+      </div>
+      <div>
+        <h3>Контакты</h3>
+        <address>
+          <p>ул. Кузнецкая, 14<br>Москва, 101000</p>
+          <p><a href="tel:+79001234567">+7 (900) 123-45-67</a></p>
+        </address>
+      </div>
+      <div>
+        <h3>Часы работы</h3>
+        <p>Ежедневно<br>с 10:00 до 21:00</p>
+        <p class="muted">Без выходных, включая праздники.</p>
+      </div>
+      <div>
+        <h3>Мы в соцсетях</h3>
+        <ul class="socials">
+          <li><a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://t.me" target="_blank" rel="noopener">Telegram</a></li>
+          <li><a href="https://vk.com" target="_blank" rel="noopener">ВКонтакте</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <p>© <span id="year">2026</span> IRON BLADE. Все права защищены.</p>
+    </div>
+  </footer>
+
+  <div class="modal" id="modal" hidden>
+    <div class="modal__backdrop" data-close></div>
+    <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title" tabindex="-1">
+      <button type="button" class="modal__close" data-close aria-label="Закрыть окно записи">×</button>
+
+      <form id="booking-form" novalidate>
+        <h2 id="modal-title">Запись в IRON BLADE</h2>
+        <p class="modal__lead">Выберите услугу, мастера и время. Мы перезвоним и подтвердим запись.</p>
+
+        <div class="field">
+          <label for="service">Услуга</label>
+          <select id="service" name="service" required>
+            <option value="" selected disabled>Выберите услугу</option>
+            <option value="haircut" data-price="1800" data-duration="45">Стрижка — 1 800 ₽</option>
+            <option value="beard" data-price="1200" data-duration="30">Оформление бороды — 1 200 ₽</option>
+            <option value="combo" data-price="2700" data-duration="75">Стрижка + борода — 2 700 ₽</option>
+            <option value="royal" data-price="1900" data-duration="40">Королевское бритьё — 1 900 ₽</option>
+          </select>
+          <p class="error" aria-live="polite"></p>
+        </div>
+
+        <div class="field">
+          <label for="master">Мастер</label>
+          <select id="master" name="master">
+            <option value="any" selected>Любой мастер</option>
+            <option value="artem">Артём Волков</option>
+            <option value="marat">Марат Исаев</option>
+            <option value="denis">Денис Орлов</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="date">Дата</label>
+          <input type="date" id="date" name="date" required>
+          <p class="error" aria-live="polite"></p>
+        </div>
+
+        <fieldset class="field" id="slots-field">
+          <legend>Время</legend>
+          <div class="slots" id="slots"></div>
+          <p class="error" aria-live="polite"></p>
+        </fieldset>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="name">Имя</label>
+            <input type="text" id="name" name="name" autocomplete="name" placeholder="Как к вам обращаться" required>
+            <p class="error" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="phone">Телефон</label>
+            <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="+7 900 000-00-00" required>
+            <p class="error" aria-live="polite"></p>
+          </div>
+        </div>
+
+        <p class="summary" id="summary" aria-live="polite"></p>
+        <button type="submit" class="btn btn--primary btn--lg btn--block">Отправить заявку</button>
+      </form>
+
+      <div class="success" id="success" hidden>
+        <div class="success__icon" aria-hidden="true">✓</div>
+        <h2 id="success-title" tabindex="-1">Заявка отправлена</h2>
+        <p id="success-text"></p>
+        <button type="button" class="btn btn--primary btn--lg" data-close>Закрыть</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
